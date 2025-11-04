@@ -150,4 +150,52 @@ function SearchableList({ items }) {
       avatarId: 'author1',
     },
   },
+  {
+    id: '6',
+    slug: 'getting-started-with-tailwind-css',
+    title: 'Getting Started with Tailwind CSS',
+    excerpt: 'A beginner-friendly introduction to the utility-first CSS framework that has taken the web development world by storm.',
+    content: `<p>Tailwind CSS is a highly customizable, low-level CSS framework that gives you all of the building blocks you need to build bespoke designs without any annoying opinionated styles you have to fight to override.</p><h3>Installation</h3><p>To get started, you install Tailwind CSS via npm:</p><pre><code class="language-bash">npm install -D tailwindcss
+npx tailwindcss init</code></pre><h3>Configuration</h3><p>Then, you add the paths to all of your template files in your <code>tailwind.config.js</code> file:</p><pre><code class="language-javascript">module.exports = {
+  content: [
+    './src/**/*.{js,ts,jsx,tsx}',
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}</code></pre><p>Now you can start using Tailwind's utility classes to style your content.</p>`,
+    imageId: 'project1',
+    date: '2024-07-28',
+    author: {
+      name: 'Alex Coder',
+      avatarId: 'author1'
+    }
+  },
+  {
+    id: '7',
+    slug: 'asynchronous-javascript-with-async-await',
+    title: 'Asynchronous JavaScript with async/await',
+    excerpt: 'Say goodbye to callback hell and make your asynchronous code cleaner and more readable with async/await.',
+    content: `<p>The <code>async</code> and <code>await</code> keywords provide a syntactic sugar on top of Promises, making asynchronous code look and behave a little more like synchronous code.</p><h3>Example</h3><p>Here's a simple example of fetching data from an API.</p><pre><code class="language-javascript">async function fetchData() {
+  try {
+    const response = await fetch('https://api.example.com/data');
+    if (!response.ok) {
+      throw new Error('Network response was not ok');
+    }
+    const data = await response.json();
+    console.log(data);
+  } catch (error) {
+    console.error('There was a problem with the fetch operation:', error);
+  }
+}
+
+fetchData();</code></pre><p>As you can see, the code is much more linear and easier to follow compared to using raw Promises or callbacks.</p>`,
+    imageId: 'project2',
+    date: '2024-08-01',
+    author: {
+      name: 'Alex Coder',
+      avatarId: 'author1'
+    }
+  }
 ];
