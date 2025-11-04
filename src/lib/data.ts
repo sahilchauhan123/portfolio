@@ -1,3 +1,4 @@
+
 export type Project = {
   id: string;
   title: string;
@@ -57,6 +58,142 @@ export const projects: Project[] = [
 ];
 
 export const posts: Post[] = [
+  {
+    id: '8',
+    slug: 'react-native-heads-up-notifications',
+    title: 'Heads-Up Notifications in React Native with Firebase & Notifee',
+    excerpt: 'A comprehensive guide to implementing and handling heads-up (high priority) notifications in React Native for both Android and iOS using Firebase Cloud Messaging and Notifee.',
+    content: `<p>Heads-up notifications are a special type of push notification that appears as a floating window at the top of the screen, allowing users to interact with it without leaving their current app. They are crucial for high-priority events like incoming calls, alarms, or urgent messages. In this guide, we'll walk through setting up and handling these notifications in a React Native app.</p>
+    
+    <h2>The Tech Stack</h2>
+    <ul>
+      <li><b>React Native:</b> The core framework for our mobile app.</li>
+      <li><b>Firebase Cloud Messaging (FCM):</b> The backbone for our push notification infrastructure. It's reliable, cross-platform, and free.</li>
+      <li><b>Notifee:</b> A powerful library for displaying and managing notifications locally on the device. While FCM delivers the message, Notifee gives us fine-grained control over how it's presented.</li>
+    </ul>
+
+    <h2>Step 1: Setting up Firebase</h2>
+    <p>Before you can send notifications, you need a Firebase project. Go to the <a href="https://console.firebase.google.com/" target="_blank" rel="noopener noreferrer">Firebase Console</a>, create a new project, and register your iOS and Android apps. Follow the setup instructions to add the necessary configuration files (<code>google-services.json</code> for Android and <code>GoogleService-Info.plist</code> for iOS) to your React Native project.</p>
+    <p>Next, install the React Native Firebase packages:</p>
+    <pre><code class="language-bash"># Install the core app package
+npm install --save @react-native-firebase/app
+
+# Install the messaging package
+npm install --save @react-native-firebase/messaging
+
+# For iOS, update your Pods
+cd ios && pod install</code></pre>
+
+    <h2>Step 2: Integrating Notifee</h2>
+    <p>Notifee will handle the presentation of our notifications. It gives us the power to create channels, set priority, and customize the notification's appearance.</p>
+    <pre><code class="language-bash"># Install Notifee
+npm install --save @notifee/react-native</code></pre>
+
+    <h2>Step 3: Handling Incoming Notifications</h2>
+    <p>The key to heads-up notifications is handling the incoming FCM message and telling the system it's high priority. We'll set up a background message handler in our app's entry point, typically <code>index.js</code>.</p>
+    <pre><code class="language-jsx">import { AppRegistry } from 'react-native';
+import App from './App';
+import { name as appName } from './app.json';
+import messaging from '@react-native-firebase/messaging';
+import notifee, { AndroidImportance } from '@notifee/react-native';
+
+// Register background handler
+messaging().setBackgroundMessageHandler(async remoteMessage => {
+  console.log('Message handled in the background!', remoteMessage);
+  await onDisplayNotification(remoteMessage);
+});
+
+async function onDisplayNotification(remoteMessage) {
+  // Request permissions (required for iOS)
+  await notifee.requestPermission();
+
+  // Create a channel (required for Android)
+  const channelId = await notifee.createChannel({
+    id: 'important',
+    name: 'Important Notifications',
+    sound: 'default',
+    importance: AndroidImportance.HIGH, // This is the key for heads-up notifications
+  });
+
+  // Display a notification
+  await notifee.displayNotification({
+    title: remoteMessage.notification.title,
+    body: remoteMessage.notification.body,
+    android: {
+      channelId,
+      importance: AndroidImportance.HIGH, // And again here
+      pressAction: {
+        id: 'default',
+      },
+    },
+    ios: {
+      // For iOS, heads-up notifications are controlled by the 'critical' property
+      // and the payload sent from FCM.
+      sound: 'default',
+      foregroundPresentationOptions: {
+        alert: true,
+        badge: true,
+        sound: true,
+      },
+    }
+  });
+}
+
+AppRegistry.registerComponent(appName, () => App);
+</code></pre>
+    <p>In the code above, setting <code>AndroidImportance.HIGH</code> is what tells Android to display the notification as a heads-up banner.</p>
+
+    <h2>Step 4: Sending a High-Priority Message from FCM</h2>
+    <p>Displaying a heads-up notification isn't just about client-side code. The server sending the message must also flag it as high priority.</p>
+    <h3>For Android</h3>
+    <p>When sending a message via the FCM API, set the <code>priority</code> to <code>high</code> in the Android-specific config.</p>
+    <pre><code class="language-json">{
+  "message": {
+    "token": "DEVICE_FCM_TOKEN",
+    "notification": {
+      "title": "Incoming Call",
+      "body": "Alex is calling you."
+    },
+    "android": {
+      "priority": "high"
+    },
+    "data": {
+      "custom_key": "custom_value"
+    }
+  }
+}</code></pre>
+    <h3>For iOS</h3>
+    <p>For iOS, you need to set the <code>apns-priority</code> header to <code>10</code> (the highest) and include the <code>sound</code> key in the APNs payload.</p>
+    <pre><code class="language-json">{
+  "message": {
+    "token": "DEVICE_FCM_TOKEN",
+    "apns": {
+      "headers": {
+        "apns-priority": "10"
+      },
+      "payload": {
+        "aps": {
+          "alert": {
+            "title": "Incoming Call",
+            "body": "Alex is calling you."
+          },
+          "sound": "default"
+        }
+      }
+    }
+  }
+}</code></pre>
+    <p>By combining the high-priority server-side payload with Notifee's high-importance channel on the client, you can reliably trigger heads-up notifications across both platforms.</p>
+    
+    <h2>Conclusion</h2>
+    <p>Heads-up notifications are a powerful tool for engaging users with time-sensitive information. By leveraging Firebase Cloud Messaging for delivery and Notifee for presentation, you can build a robust and highly customizable notification system in your React Native application. Remember to use them sparingly to avoid disrupting the user experience.</p>`,
+    imageId: 'post-notifee',
+    date: '2024-08-05',
+    author: {
+      name: 'Alex Coder',
+      avatarId: 'author1',
+    },
+  },
   {
     id: '1',
     slug: 'mastering-server-components',
