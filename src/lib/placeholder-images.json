@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project1",
+      "description": "Abstract technology background for QuantumLeap AI project",
+      "imageUrl": "https://images.unsplash.com/photo-1644088379091-d574269d422f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzYyMTk0MTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "project2",
+      "description": "Design patterns for Nova Design System project",
+      "imageUrl": "https://images.unsplash.com/photo-1702635395908-4839cefd2d3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXNpZ24lMjBwYXR0ZXJuc3xlbnwwfHx8fDE3NjIyMjA3NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "design patterns"
+    },
+    {
+      "id": "project3",
+      "description": "A map with a nature theme for EcoRoute project",
+      "imageUrl": "https://images.unsplash.com/photo-1570874521602-f0ba77f74c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmF0dXJlJTIwbWFwfGVufDB8fHx8MTc2MjIyMDc0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nature map"
+    },
+    {
+      "id": "project4",
+      "description": "Cyber security dashboard visualization",
+      "imageUrl": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y3liZXIlMjBzZWN1cml0eXxlbnwwfHx8fDE3NjIxNDkyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyber security"
+    },
+    {
+      "id": "post1",
+      "description": "Server code on a screen for blog post on Server Components",
+      "imageUrl": "https://images.unsplash.com/photo-1667372459470-5f61c93c6d3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzZXJ2ZXIlMjBjb2RlfGVufDB8fHx8MTc2MjE1NjU3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "server code"
+    },
+    {
+      "id": "post2",
+      "description": "Minimalist interior design for blog post on minimalist design",
+      "imageUrl": "https://images.unsplash.com/photo-1705321963943-de94bb3f0dd3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtaW5pbWFsaXN0JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYyMTM1MTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist interior"
+    },
+    {
+      "id": "post3",
+      "description": "Binary code for WebAssembly blog post",
+      "imageUrl": "https://images.unsplash.com/photo-1547190027-9156686aa2f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaW5hcnklMjBjb2RlfGVufDB8fHx8MTc2MjE2MDE2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "binary code"
+    },
+    {
+      "id": "author1",
+      "description": "Portrait of a person for author avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "hero",
+      "description": "Minimalist desk setup",
+      "imageUrl": "https://images.unsplash.com/photo-1518655048521-f130df041f66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZGVza3xlbnwwfHx8fDE3NjIxNzkyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist desk"
+    }
+  ]
 }
