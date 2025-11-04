@@ -43,6 +43,18 @@
       "imageHint": "binary code"
     },
     {
+      "id": "post4",
+      "description": "Close-up of CSS code on a monitor for responsive typography post",
+      "imageUrl": "https://images.unsplash.com/photo-1585384107568-5bc588c7eefd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjc3MlMjBjb2RlfGVufDB8fHx8MTc2MjE3NTg5N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "css code"
+    },
+    {
+      "id": "post5",
+      "description": "React code on a screen for search filter post",
+      "imageUrl": "https://images.unsplash.com/photo-1653387319597-84bde7e5368e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZWFjdCUyMGNvZGV8ZW58MHx8fHwxNzYyMTY4MDQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "react code"
+    },
+    {
       "id": "author1",
       "description": "Portrait of a person for author avatar",
       "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",

@@ -96,4 +96,58 @@ export const posts: Post[] = [
       avatarId: 'author1',
     },
   },
+  {
+    id: '4',
+    slug: 'responsive-typography-guide',
+    title: 'A Guide to Responsive Typography with CSS',
+    excerpt: 'Learn how to create fluid and responsive typography using modern CSS techniques like clamp() for a seamless user experience across all devices.',
+    content: `<p>Creating text that scales beautifully across different screen sizes is a hallmark of modern web design. Forget complex media queries for every breakpoint. With the CSS <code>clamp()</code> function, you can set a font size that grows with the viewport, but doesn't shrink or grow past a minimum and maximum size.</p><h2>How it Works</h2><p>The <code>clamp()</code> function accepts three arguments: a minimum value, a preferred value, and a maximum value.</p><pre><code class="language-css">.title {
+  font-size: clamp(2rem, 1rem + 5vw, 4rem);
+}</code></pre><p>In this example, the font-size will try to be <code>1rem + 5vw</code>, but will never be smaller than <code>2rem</code> or larger than <code>4rem</code>. This single line of code provides incredible flexibility and responsiveness.</p>`,
+    imageId: 'post4',
+    date: '2024-07-22',
+    author: {
+      name: 'Alex Coder',
+      avatarId: 'author1',
+    },
+  },
+  {
+    id: '5',
+    slug: 'building-a-search-filter-with-react',
+    title: 'Building a Dynamic Search Filter in React',
+    excerpt: 'A practical guide to creating a client-side search filter component in React using hooks like useState and useMemo for optimal performance.',
+    content: `<p>Filtering a list of data based on user input is a very common feature in web applications. Let's build a simple, yet powerful search filter component in React.</p><h2>The Component</h2><p>We'll use the <code>useState</code> hook to manage the search query and <code>useMemo</code> to efficiently filter the data only when the query or the data list changes.</p><pre><code class="language-jsx">import React, { useState, useMemo } from 'react';
+
+function SearchableList({ items }) {
+  const [query, setQuery] = useState('');
+
+  const filteredItems = useMemo(() => {
+    return items.filter(item =>
+      item.name.toLowerCase().includes(query.toLowerCase())
+    );
+  }, [items, query]);
+
+  return (
+    <div>
+      <input
+        type="text"
+        value={query}
+        onChange={e => setQuery(e.target.value)}
+        placeholder="Search..."
+      />
+      <ul>
+        {filteredItems.map(item => (
+          <li key={item.id}>{item.name}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}</code></pre><p>This component is reusable and performs well, as it avoids re-calculating the filtered list on every render, thanks to <code>useMemo</code>.</p>`,
+    imageId: 'post5',
+    date: '2024-07-24',
+    author: {
+      name: 'Alex Coder',
+      avatarId: 'author1',
+    },
+  },
 ];
