@@ -26,7 +26,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
             alt={project.title}
             width={600}
             height={400}
-            className="w-full h-auto object-cover transition-transform duration-300 group-hover:scale-105"
+            className="w-full h-auto aspect-[3/2] object-cover transition-transform duration-300 group-hover:scale-105"
             data-ai-hint={projectImage.imageHint}
           />
         </div>
