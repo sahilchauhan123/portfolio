@@ -6,7 +6,7 @@ import { posts } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Calendar } from 'lucide-react';
 import { format } from 'date-fns';
-import { useEffect, useRef, use } from 'react';
+import { useEffect, useRef } from 'react';
 import hljs from 'highlight.js';
 import 'highlight.js/styles/github-dark.css';
 
@@ -20,8 +20,7 @@ function getPlaceholder(id: string) {
   return PlaceHolderImages.find((p) => p.id === id);
 }
 
-export default function PostPage({ params: paramsProp }: PostPageProps) {
-  const params = use(Promise.resolve(paramsProp));
+export default function PostPage({ params }: PostPageProps) {
   const post = posts.find((p) => p.slug === params.slug);
   const contentRef = useRef<HTMLDivElement>(null);
 
